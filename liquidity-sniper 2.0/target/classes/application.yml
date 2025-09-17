@@ -1,0 +1,47 @@
+
+#------------------
+# =========================
+# RPC Endpoints
+# =========================
+rpc:
+  eth:
+    url: https://eth-mainnet.g.alchemy.com/v2/qsuwyj-Y8DS4KkNeGJhmv       # Replace with your Infura Project ID
+    websocket-url: wss://eth-mainnet.g.alchemy.com/v2/qsuwyj-Y8DS4KkNeGJhmv
+  sol:
+    url: https://api.mainnet-beta.solana.com                         # Solana mainnet RPC
+    commitment: processed
+
+# =========================
+# Dex Pool Configuration
+# =========================
+dex:
+  ethPoolAddress: "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"       # Example: Uniswap V2 Router
+  ethPair: "ETH/USDC"
+  solProgramOrPool: "RVKd61ztZW9ZKBLXWvY4gRqiK2JjS2j7K2H9h4mFmFQ"    # Raydium swap program ID
+  solPair: "SOL/USDC"
+
+# =========================
+# Telegram Bot
+# =========================
+telegram:
+  bot:
+    token: "YOUR_BOT_TOKEN"                                         # Replace with your bot token
+  chat:
+    id: "YOUR_CHAT_ID"                                              # Replace with your chat ID
+
+# =========================
+# Redis Cache
+# =========================
+redis:
+  host: "localhost"
+  port: 6379
+
+# =========================
+# Scheduler / Misc (Optional)
+# =========================
+scheduler:
+  ethScanDelayMs: 5000
+  solScanDelayMs: 7000
+
+
+

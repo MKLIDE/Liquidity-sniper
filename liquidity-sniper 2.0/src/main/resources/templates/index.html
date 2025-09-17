@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Crypto Dashboard</title>
+    <link rel="stylesheet" th:href="@{/styles.css}">
+</head>
+<body>
+    <h1>Crypto Tracker</h1>
+
+    <section>
+        <h2>Test Alerts</h2>
+        <button onclick="showAlert()">Show Alert</button>
+    </section>
+
+    <section>
+        <h2>Execute Test Trade</h2>
+        <button onclick="executeTrade()">Execute Trade</button>
+        <p id="tradeResult"></p>
+    </section>
+
+    <section>
+        <h2>Fetch Solana Data</h2>
+        <button id="test-solana">Get Solana Data</button>
+        <div id="solanaData"></div>
+    </section>
+
+    <section>
+        <h2>Fetch Ethereum Data</h2>
+        <button id="test-ethereum">Get Ethereum Data</button>
+        <div id="ethData"></div>
+    </section>
+
+    <script th:src="@{/app.js}"></script>
+</body>
+</html>
+
